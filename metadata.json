@@ -1,0 +1,7 @@
+{
+  "name": "Muse - AI Writing Partner",
+  "description": "A distraction-free magic writing experience where AI acts as a true thought partner. Edit inline, generate content from files, and get proactive feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
